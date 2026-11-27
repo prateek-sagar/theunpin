@@ -10,12 +10,12 @@ export default function ContactCTA() {
           </p>
         </div>
         <div className="cta-action">
-          <a className="btn btn-primary btn-lg" href="mailto:hello@theunpin.com">
+          <a className="btn btn-primary btn-lg" href="mailto:contact@theunpin.in">
             Book a Discovery Call
           </a>
           <p className="cta-contact">
             Or reach us directly at{" "}
-            <a href="mailto:hello@theunpin.com">hello@theunpin.com</a>
+            <a href="mailto:contact@theunpin.in">contact@theunpin.in</a>
           </p>
         </div>
       </div>

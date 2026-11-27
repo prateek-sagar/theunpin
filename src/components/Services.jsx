@@ -1,39 +1,40 @@
 const services = [
   {
     number: "01",
-    title: "Software Engineering",
+    title: "CI/CD Pipelines",
     description:
-      "Custom applications, APIs, backend systems, integrations, and modernization.",
+      "Continuous integration and delivery pipelines — from straightforward automation to AI-assisted review, testing, and release workflows.",
   },
   {
     number: "02",
-    title: "DevOps & Platform Engineering",
+    title: "RAG Pipeline Build & Deploy",
     description:
-      "CI/CD, infrastructure as code, deployment automation, and developer workflows.",
+      "End-to-end retrieval-augmented generation: ingestion, embeddings, vector search, and deployment of grounded AI answers over your own data.",
   },
   {
     number: "03",
-    title: "Cloud & Infrastructure",
+    title: "AI-Integrated Software & APIs",
     description:
-      "Cloud architecture, migration, capacity planning, and cost optimization.",
+      "Custom software and APIs with AI built in — assistants, automation, and intelligent workflows integrated into your existing systems.",
   },
   {
     number: "04",
-    title: "Reliability & Optimization",
+    title: "Kubernetes & Docker Automation",
     description:
-      "Monitoring, observability, performance analysis, and incident readiness.",
+      "Containerization, orchestration, and automated deployment of workloads across Kubernetes and Docker environments.",
   },
 ];
 
 export default function Services() {
   return (
-    <section className="section section-light" id="services">
+    <section className="section section-white" id="services">
       <div className="container">
         <div className="section-head">
-          <h2>Engineering for what matters most.</h2>
+          <p className="eyebrow">Services</p>
+          <h2>From pipeline to production.</h2>
           <p>
-            We focus on the engineering areas that directly impact your ability to grow, deliver
-            value, and stay profitable.
+            Hands-on engagements that modernize how you build, ship, and run software — with AI
+            applied where it earns its place.
           </p>
         </div>
 

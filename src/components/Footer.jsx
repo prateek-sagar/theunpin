@@ -2,6 +2,7 @@ import BrandPin from "./BrandPin.jsx";
 
 const footerNav = [
   { label: "Services", href: "#services" },
+  { label: "Capabilities", href: "#capabilities" },
   { label: "Our Approach", href: "#approach" },
   { label: "About", href: "#about" },
   { label: "Contact", href: "#contact" },
@@ -35,7 +36,7 @@ export default function Footer() {
         <div className="footer-contact">
           <h2 className="footer-heading">Contact</h2>
           <p>
-            <a href="mailto:hello@theunpin.com">hello@theunpin.com</a>
+            <a href="mailto:contact@theunpin.in">contact@theunpin.in</a>
           </p>
           <p className="footer-note">Remote-first · Working across time zones</p>
         </div>

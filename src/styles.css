@@ -289,7 +289,7 @@ button:focus-visible {
 .nav-list {
   display: flex;
   align-items: center;
-  gap: 28px;
+  gap: 24px;
   list-style: none;
   padding: 0;
 }
@@ -362,6 +362,11 @@ button:focus-visible {
   color: var(--ink);
 }
 
+.section-white {
+  background-color: var(--white);
+  color: var(--ink);
+}
+
 .section-dark {
   background-color: var(--navy);
   color: var(--offwhite);
@@ -370,6 +375,10 @@ button:focus-visible {
 .section-head {
   max-width: 760px;
   margin-bottom: clamp(40px, 5vw, 64px);
+}
+
+.section-head .eyebrow {
+  margin-bottom: 12px;
 }
 
 .section-head h2 {
@@ -829,7 +838,7 @@ button:focus-visible {
   font-size: 0.95rem;
 }
 
-/* ---------- Services ---------- */
+/* ---------- Capabilities & Services ---------- */
 
 .service-list {
   list-style: none;
@@ -1164,7 +1173,7 @@ button:focus-visible {
   }
 }
 
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   .nav-toggle {
     display: inline-flex;
   }
