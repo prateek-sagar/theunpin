@@ -2,6 +2,7 @@ import Header from "./components/Header.jsx";
 import Hero from "./components/Hero.jsx";
 import Capabilities from "./components/Capabilities.jsx";
 import Services from "./components/Services.jsx";
+import RagCalculator from "./components/RagCalculator.jsx";
 import Approach from "./components/Approach.jsx";
 import About from "./components/About.jsx";
 import ContactCTA from "./components/ContactCTA.jsx";
@@ -19,6 +20,7 @@ export default function App() {
       <main>
         <Hero />
         <Services />
+        <RagCalculator />
         <Capabilities />
         <Approach />
         <About />

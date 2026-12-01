@@ -4,6 +4,7 @@ import BrandPin from "./BrandPin.jsx";
 const navItems = [
   { label: "Home", href: "#home" },
   { label: "Services", href: "#services" },
+  { label: "Calculator", href: "#calculator" },
   { label: "Capabilities", href: "#capabilities" },
   { label: "Our Approach", href: "#approach" },
   { label: "About", href: "#about" },

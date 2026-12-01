@@ -10,6 +10,8 @@ const services = [
     title: "RAG Pipeline Build & Deploy",
     description:
       "End-to-end retrieval-augmented generation: ingestion, embeddings, vector search, and deployment of grounded AI answers over your own data.",
+    href: "#calculator",
+    linkLabel: "Estimate this stack",
   },
   {
     number: "03",
@@ -48,8 +50,8 @@ export default function Services() {
                 <h3 className="service-title">{service.title}</h3>
                 <p className="service-text">{service.description}</p>
               </div>
-              <a className="text-link" href="#contact">
-                Discuss this
+              <a className="text-link" href={service.href ?? "#contact"}>
+                {service.linkLabel ?? "Discuss this"}
               </a>
             </li>
           ))}
