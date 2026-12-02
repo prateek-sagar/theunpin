@@ -6,7 +6,6 @@ import RagCalculator from "./components/RagCalculator.jsx";
 import Approach from "./components/Approach.jsx";
 import About from "./components/About.jsx";
 import ContactCTA from "./components/ContactCTA.jsx";
-import ThreadField from "./components/ThreadField.jsx";
 import Footer from "./components/Footer.jsx";
 import { Analytics } from "@vercel/analytics/react"
 
